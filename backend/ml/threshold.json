@@ -1,0 +1,83 @@
+{
+  "threshold": 0.16150450069070174,
+  "recall_threshold": 0.16150450069070174,
+  "precision_threshold": 0.463,
+  "policy": "3단계 tier — 심각: precision ≥ 0.7 최저 t / 경계: recall ≥ 0.9 최대 precision / 안전: 그 외",
+  "test_metrics": {
+    "recall_threshold": {
+      "threshold": 0.16150450069070174,
+      "recall": 0.9044117647058824,
+      "precision": 0.5125,
+      "f1": 0.6542553191489362,
+      "tp": 123,
+      "fn": 13,
+      "fp": 117,
+      "tn": 443
+    },
+    "precision_threshold": {
+      "threshold": 0.463,
+      "recall": 0.625,
+      "precision": 0.7024793388429752,
+      "f1": 0.6614785992217899,
+      "tp": 85,
+      "fn": 51,
+      "fp": 36,
+      "tn": 524
+    },
+    "roc_auc": 0.9088366596638656
+  },
+  "split": {
+    "train_size": 4332,
+    "test_size": 696,
+    "policy": "time-based via training_window.split (train+val ≤2024, test 2025~2026)",
+    "seed": 20260505
+  },
+  "model_params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 8,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 8,
+    "min_samples_split": 20,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 20260505,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_cols": [
+    "reference_month",
+    "reference_hour",
+    "reference_day_of_year",
+    "month_sin",
+    "month_cos",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "is_spring_fire_season",
+    "is_winter_dry_season",
+    "is_daytime",
+    "is_nighttime",
+    "representative_longitude",
+    "representative_latitude",
+    "admin_unit_urban_dong",
+    "admin_unit_town_eup",
+    "admin_unit_rural_myeon",
+    "forest_interface_signal",
+    "road_access_context_signal",
+    "slope_signal",
+    "dryness_class_signal",
+    "settlement_interface_signal",
+    "target_window_hours"
+  ],
+  "trained_at": "2026-05-12T10:57:53.710403+00:00"
+}

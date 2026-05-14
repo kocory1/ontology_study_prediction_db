@@ -1,0 +1,85 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+
+# 가상환경
+.venv/
+venv/
+env/
+ENV/
+
+# 테스트/캐시
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Node / Frontend =====
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== 환경변수 / 비밀 =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# ===== 데이터 (크고 재현 가능) =====
+# 대용량 raw 다운로드
+data/raw/SOURCE_KMA_OBSERVED_WEATHER/snapshots/full_2016_2026/
+
+# 중간/최종 산출물 (ETL로 재생성 가능)
+data/processed/asos_effective_humidity.csv
+data/processed/region_dryness_timeseries.csv
+data/processed/training_windows.csv
+data/processed/region_to_station.csv
+
+# SQLite DB (수백 MB)
+data/sqlite/*.db
+data/sqlite/*.db-journal
+data/sqlite/*.db-wal
+data/sqlite/*.db-shm
+
+# 모델 바이너리
+backend/ml/model.pkl
+backend/ml/*.pkl
+backend/ml/*.joblib
+
+# GeoJSON (큰 폴리곤)
+data/geojson/regions_with_score.geojson
+
+# 압축 아카이브
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ===== OS / 에디터 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== 작업 임시 =====
+*.tmp
+*.bak
+*.orig
+scratch/
+tmp/
